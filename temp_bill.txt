@@ -1,0 +1,13 @@
+=== Chetan Kirana Bill ===
+Date: 09-10-2025   Time: 12:35:52 PM
+Customer Name: Mangesh Nagarkar
+Address: banshi nagar metro station nagpur
+Mobile: 7498954661
+
+Product               Qty     Price     Total
+--------------------------------------------------
+       Smooth           2   10.0     20.00   
+        Coke            2   25.0     50.00   
+   mmango fruity        1   30.0     30.00   
+
+Total: ₹ 100.00
